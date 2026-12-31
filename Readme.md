@@ -92,9 +92,6 @@ canvas animation, and interaction logic.
 -   LinkedIn: [Prashant
     Kumar](https://www.linkedin.com/in/prashant-kumar-97873624a/)
 -   GitHub: [Devprk](https://github.com/Devprk)
+-   Live:(https://devprk.github.io/codeeditor/)
 
-## License
 
-No license information is specified yet. Add a `LICENSE` file if you
-want others to use, modify, or distribute this project under explicit
-terms.
